@@ -5,7 +5,7 @@ A full-stack web application demonstrating how users can organise medication sch
 
 ## Application Preview
 
-![MedTracker Dashboard](./dashboard.png)
+![MedTracker Dashboard](../dashboard.png)
 
 ## Features
 
