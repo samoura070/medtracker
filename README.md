@@ -3,6 +3,10 @@
 
 A full-stack web application demonstrating how users can organise medication schedules, track daily completion and monitor progress through an interactive dashboard.
 
+## Application Preview
+
+![MedTracker Dashboard](dashboard.png)
+
 ## Features
 
 - Add and remove medication entries
